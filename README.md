@@ -3,12 +3,12 @@
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=698&text=Hello!%20I'm%20Vibhasri" alt="Hello! I&#39;m Vibhasri" />
   </a>
 </p>
-
+ 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=f778ba&center=true&vCenter=true&width=760&height=44&lines=Leave%20the%20world%20a%20better%20place%20than%20you%20found%20it;I'm%20just%20doing%20it%20through%20code%20%3A)" alt="Typing headlines" />
 </p>
 
-### 🚀 About Me
+### About Me
 
 CS senior at Purdue focused on Machine Learning and Systems. I enjoy the full range, from training models to writing low-level systems code, and I care about building things that actually bring impact.
 
